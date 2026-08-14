@@ -1,0 +1,43 @@
+---
+title: KYC/KYB & Identity Verification
+domain: fintech
+---
+
+# KYC/KYB & Identity Verification
+
+**APQC Process Reference:** 3.1.2 (Identify and understand customers)
+
+<DeliverableChecklist 
+  id="fintech-kyc"
+  items="KYC Decision Flow Diagram | PII Data Sensitivity Matrix | API Field Mapping (Front-end to Provider) | Sanction Screening Rule Definitions | Exception Handling Process Flow"
+/>
+
+## Node Knowledge: The Process Lifecycle
+1. **Data Collection:** Capturing government-issued IDs (passports, licenses) and liveness biometrics.
+2. **Document Authentication:** Validating security features on IDs via automated OCR and AI-base liveness checks.
+3. **Database Screening:** Checking customer data against PEP (Politically Exposed Persons) and global sanctions lists.
+4. **Adverse Media Check:** Periodic or real-time searching for news records indicating financial crime risk.
+
+---
+
+## 📈 Key BA Activities (BABOK® Alignment)
+
+*   **Strategy Analysis (BABOK® 6.0):** Defining the risk appetite of the institution vs. customer friction.
+*   **Requirements Life Cycle Management (BABOK® 5.0):** Ensuring compliance requirements are traceable from policy to implementation.
+*   **Non-Functional Requirements:** Defining data privacy standards (GDPR/SOC2) and high-availability SLAs for real-time verification.
+
+---
+
+## 💡 Expert BA Review
+
+> [!TIP]
+> **From the Desk of a Lead Business Analyst**
+> Don't just follow legal's instructions. As a BA, you must identify the "Secondary Identification" path. If a user fails automated verification, what's the manual fallback? If you don't design this, you'll see a 30% drop-off in your conversion funnel.
+
+---
+
+## Enterprise Software Implementation Reference
+
+*   **Salesforce Financial Services Cloud:** Often the "System of Record" that triggers KYC workflows.
+*   **Fenergo:** The industry leader in CLM (Client Lifecycle Management) for institutional banking.
+*   **Pega KYC:** Rules-driven workflow engine for complex global regulatory compliance.
